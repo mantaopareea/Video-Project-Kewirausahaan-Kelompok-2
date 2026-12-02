@@ -1,0 +1,102 @@
+{
+  "narrators": {
+    "syifa": {
+      "name": "Syifa Amalia Hariyanti",
+      "label": "Narator 1",
+      "voice": "id-ID-GadisNeural",
+      "pitch": "+0Hz",
+      "rateOffset": 0,
+      "color": "#f472b6"
+    },
+    "daffa": {
+      "name": "Daffa Ramadhan Jauhari",
+      "label": "Narator 2",
+      "voice": "id-ID-ArdiNeural",
+      "pitch": "+6Hz",
+      "rateOffset": 2,
+      "color": "#38a1f3"
+    },
+    "abyan": {
+      "name": "Abyan Ezra Yudhistira",
+      "label": "Narator 3",
+      "voice": "id-ID-ArdiNeural",
+      "pitch": "-8Hz",
+      "rateOffset": -4,
+      "color": "#fb923c"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_opening",
+      "narrator": "syifa",
+      "duration": 28,
+      "text": "Pernah nggak sih kalian bertanya-tanya, kenapa ada startup yang bisa bertahan selama bertahun-tahun, sementara yang lain justru gagal bahkan sebelum genap satu tahun? Salah satu hal yang perlu dipahami ketika membangun bisnis adalah bagaimana kita mengenali pasar. Nah, kali ini kita akan membahas tentang Market Segmentation atau segmentasi pasar."
+    },
+    {
+      "id": "s02_pillars",
+      "narrator": "syifa",
+      "duration": 32,
+      "text": "Dalam membangun sebuah bisnis, ada tiga fondasi penting yang perlu diperhatikan. Pertama adalah passion, yaitu gairah dan ketertarikan yang mendorong seseorang untuk membangun bisnis. Kedua adalah team, karena sebuah bisnis membutuhkan kerja sama dari orang-orang dengan kemampuan yang berbeda. Dan yang ketiga adalah market segmentation, yaitu kemampuan memahami dan menentukan pasar yang tepat. Ketiganya saling berkaitan dan menjadi dasar penting dalam perjalanan sebuah startup."
+    },
+    {
+      "id": "s03_passion",
+      "narrator": "syifa",
+      "duration": 38,
+      "text": "Fondasi pertama adalah passion atau gairah yang kuat terhadap sesuatu yang ingin kita bangun. Passion menjadi alasan mengapa seorang entrepreneur tetap mau berusaha meskipun menghadapi berbagai kesulitan. Bayangkan seseorang yang sedang membangun bisnis. Pada awalnya mungkin semuanya terasa menyenangkan, tetapi seiring berjalannya waktu, pasti akan ada hambatan, kegagalan, bahkan rasa lelah. Di sinilah passion berperan. Dengan adanya passion, seseorang memiliki dorongan untuk terus belajar, memperbaiki kesalahan, dan bertahan menghadapi proses yang panjang. Tanpa passion, akan jauh lebih sulit bagi seseorang untuk melewati berbagai tantangan dalam membangun startup."
+    },
+    {
+      "id": "s04_compare",
+      "narrator": "syifa",
+      "duration": 42,
+      "text": "Passion juga membedakan entrepreneur sejati dengan entrepreneurial tourist. Entrepreneur sejati bukan hanya tertarik pada hasil akhir, tetapi juga siap menjalani prosesnya. Mereka mau belajar dari kegagalan, memiliki kerendahan hati, dan tetap bertahan ketika menghadapi hambatan. Sementara itu, entrepreneurial tourist cenderung hanya tertarik pada sisi menarik dari dunia bisnis. Ketika menghadapi kesulitan, mereka lebih mudah mundur dan enggan keluar dari zona nyaman. Jadi, menjadi entrepreneur bukan hanya tentang memulai bisnis, tetapi juga tentang kesiapan untuk menjalani seluruh prosesnya. Selanjutnya, kita akan membahas mengapa membangun bisnis juga membutuhkan sebuah tim."
+    },
+    {
+      "id": "s05_team",
+      "narrator": "daffa",
+      "duration": 32,
+      "text": "Selain passion, sebuah bisnis juga tidak bisa dijalankan sendirian. Dalam menjalankan perusahaan, ada banyak aspek yang harus diperhatikan, mulai dari pengembangan produk, pengelolaan keuangan, hingga pemasaran. Jika semua hal tersebut dikerjakan oleh satu orang, tentu akan sangat sulit untuk mengelolanya secara maksimal. Karena itu, kerja sama tim menjadi hal yang penting. Dengan adanya tim, setiap orang dapat berfokus pada keahlian masing-masing sehingga pekerjaan menjadi lebih efektif dan bisnis memiliki peluang untuk berkembang lebih besar."
+    },
+    {
+      "id": "s06_3h",
+      "narrator": "daffa",
+      "duration": 36,
+      "text": "Salah satu cara untuk memahami pembagian peran dalam tim startup adalah melalui model 3H. Yang pertama adalah Hacker, yaitu orang yang berfokus pada pengembangan produk secara teknis. Kedua adalah Hustler, yang bertanggung jawab terhadap aspek bisnis, pemasaran, dan strategi penjualan. Kemudian yang ketiga adalah Hipster, yaitu orang yang memahami pengalaman pelanggan, desain, dan estetika produk. Ketiga peran ini memiliki fokus yang berbeda, tetapi saling melengkapi untuk membangun sebuah bisnis."
+    },
+    {
+      "id": "s07_definition",
+      "narrator": "daffa",
+      "duration": 32,
+      "text": "Nah, sekarang kita masuk ke pembahasan utama, yaitu market segmentation. Market segmentation adalah proses membagi pasar yang luas menjadi beberapa segmen yang lebih kecil. Setiap segmen memiliki karakteristik dan kebutuhan yang lebih spesifik. Tujuannya adalah menemukan high yield segment, yaitu segmen pasar dengan potensi paling tinggi yang dapat dijadikan target utama perusahaan. Dengan memahami hal ini, perusahaan dapat mengetahui siapa pelanggan yang sebenarnya ingin mereka layani."
+    },
+    {
+      "id": "s08_steps",
+      "narrator": "daffa",
+      "duration": 40,
+      "text": "Dalam melakukan segmentasi pasar, terdapat enam langkah yang bisa diikuti. Dimulai dari Step 0, yaitu menentukan passion. Step 1, membuat ide umum. Step 2, menentukan industri yang sesuai. Step 3, mengidentifikasi end-user atau pengguna akhir. Step 4, mengidentifikasi tugas yang dilakukan atau kebutuhan end-user. Dan Step 5, mengidentifikasi spesialisasi pengguna. Keenam langkah ini membantu kita memahami pasar secara lebih terarah, mulai dari hal yang kita sukai hingga siapa pengguna yang akan menjadi target bisnis."
+    },
+    {
+      "id": "s09_techniques",
+      "narrator": "abyan",
+      "duration": 34,
+      "text": "Ada beberapa teknik yang perlu diperhatikan ketika melakukan market segmentation. Pertama, mulailah dari passion dan jangan terlalu membatasi ide. Carilah subsegmen kecil yang sesuai dengan keahlian kita. Kedua, hati-hati dengan ide yang terlihat terlalu jelas, karena bisa jadi ide tersebut sudah jenuh atau belum tergali secara mendalam. Ketiga, jangan terburu-buru menggabungkan segmen yang terlihat mirip, sebab perbedaan kecil justru bisa menjadi peluang bisnis. Terakhir, gunakan Market Segmentation Matrix untuk membandingkan berbagai segmen dan menentukan mana yang paling potensial."
+    },
+    {
+      "id": "s10_research",
+      "narrator": "abyan",
+      "duration": 42,
+      "text": "Selain segmentasi, riset pasar juga harus dilakukan secara efektif. Ada beberapa hal yang perlu diperhatikan. Pertama, multi-dimensional, artinya riset harus melihat berbagai sisi pelanggan, mulai dari faktor rasional, emosional, ekonomi, sosial, hingga budaya. Kedua, continuous, karena pasar dan pelanggan terus berubah, sehingga riset tidak boleh hanya dilakukan sekali. Ketiga, non-tradable, artinya pemahaman terhadap pasar merupakan aset inti perusahaan dan berbahaya jika seluruh riset diserahkan kepada pihak eksternal. Selanjutnya, riset juga memiliki dua fungsi. Sebagai Hypothesis Validator, yaitu untuk menguji dan memvalidasi ide sebelum produk dibuat. Sementara sebagai Hypothesis Generator, riset digunakan untuk menghasilkan ide-ide baru melalui eksperimen."
+    },
+    {
+      "id": "s11_recap",
+      "narrator": "abyan",
+      "duration": 32,
+      "text": "Dari seluruh pembahasan tadi, kita bisa melihat bahwa membangun startup membutuhkan lebih dari sekadar ide bisnis. Ada tiga fondasi utama yang saling berkaitan. Passion menjadi bahan bakar agar kita mampu bertahan menghadapi berbagai tantangan. Team memberikan kekuatan melalui kerja sama dan pembagian peran sesuai keahlian. Sedangkan market segmentation membantu kita menemukan siapa sebenarnya pelanggan yang harus kita layani. Ketiganya menjadi dasar penting agar sebuah startup dapat dibangun dengan lebih terarah."
+    },
+    {
+      "id": "s12_closing",
+      "narrator": "abyan",
+      "duration": 32,
+      "text": "Jadi, itulah pembahasan kita mengenai Market Segmentation dan tiga fondasi penting dalam membangun startup. Semoga materi ini bisa membantu kita memahami pentingnya mengenali pasar sebelum membangun sebuah bisnis. Terima kasih sudah menyaksikan video ini. Sampai jumpa!"
+    }
+  ]
+}
